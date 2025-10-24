@@ -1,0 +1,12 @@
+.product-page {
+  padding: 2rem;
+  background: linear-gradient(to bottom, #ffe6f0, #fff0f5);
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-top: 2rem;
+}

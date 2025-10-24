@@ -1,0 +1,30 @@
+.Hero{
+      text-align:  center;
+      position: absolute;
+      left: 370px;
+      color: azure;
+      top: 250px;
+}
+html{
+      scroll-behavior: smooth;
+}
+ section{
+      min-height: 100vh;
+      padding: 60px 20px;
+ }
+ @media (max-width: 1920px){
+      .Hero{
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+      }
+ }
+ @media (max-width: 1920px){
+      .img1{
+            width: 100%;
+            min-height: auto;
+            min-width: 100%;
+      }
+}
+      
+ 
